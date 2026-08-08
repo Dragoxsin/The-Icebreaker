@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: var(--gb-bg, #F7F2EC);
+    color: var(--gb-text, #2C1E16);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+}
+
+/* Light Dark Brownish Theme Variables */
+:root {
+  --gb-bg: #F7F2EC;
+  --gb-card: #FFFFFF;
+  --gb-text: #2C1E16;
+  --gb-primary: #6E432A;
+  --gb-primary-hover: #52311C;
+  --gb-border: #D8C9B9;
+  --gb-secondary-bg: #EFE4D6;
+}

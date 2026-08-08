@@ -1,0 +1,6 @@
+{
+  "name": "The Icebreaker",
+  "description": "Anxiety reduction & overthinking relief tool with guided breathing exercises, grounding techniques, and AI-powered situational icebreakers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
